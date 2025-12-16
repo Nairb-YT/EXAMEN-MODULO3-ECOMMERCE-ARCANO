@@ -1,6 +1,6 @@
 """
 Módulo catálogo
-Catálogo de productos de hechicería medieval
+Catálogo de productos de hechicería
 Moneda utilizada: PA (Peso Arcano)
 """
 
@@ -22,7 +22,7 @@ def obtener_catalogo() -> Dict[int, dict]:
         5: {"nombre": "Hechizo de Invisibilidad breve", "categoria": "hechizos", "precio": 30000},
         6: {"nombre": "Encantamiento de Proteccion arcana", "categoria": "hechizos", "precio": 27000},
 
-        # ARMAS MÁGICAS
+        # ARMAS MAGICAS
         7: {"nombre": "Espada Runica del Norte", "categoria": "armas_magicas", "precio": 95000},
         8: {"nombre": "Arco Elfico encantado", "categoria": "armas_magicas", "precio": 78000},
         9: {"nombre": "Daga Sombría", "categoria": "armas_magicas", "precio": 62000},

@@ -1,6 +1,6 @@
 """
 Módulo carrito
-Maneja el saco de viaje del aventurero
+saco de viaje del aventurero
 """
 
 from typing import Dict, List
@@ -39,13 +39,13 @@ def agregar_al_carrito(catalogo: Dict[int, dict], carrito: List[dict]) -> None:
 
 def mostrar_carrito_y_total(carrito: List[dict]) -> float:
     """
-    Muestra el carrito y retorna el total a pagar
+    Muestra el carrito y retorna al total a pagar
     """
     if len(carrito) == 0:
         print("El saco de viaje esta vacio")
-        return 0.0
+        return 0
 
-    total = 0.0
+    total = 0
     print("\nSACO DE VIAJE DEL AVENTURERO")
 
     for item in carrito:
